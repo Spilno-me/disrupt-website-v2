@@ -10,8 +10,8 @@ import {
   WhyDifferentSection,
   FutureCapabilitiesSection,
   ContactSection,
-  optimizedImages,
 } from '@adrozdenko/design-system'
+import { optimizedImages } from '@/assets/optimized'
 import { I18nLoader } from '@/components/I18nLoader'
 import { useRouterNavigation } from '@/hooks/useRouterNavigation'
 
@@ -35,12 +35,12 @@ function App() {
             showParticles={true}
             showGridBlob={false}
           />
-          <AIPlatformSection />
-          <WhoWeHelpSection />
+          <AIPlatformSection image={optimizedImages.feature1} />
+          <WhoWeHelpSection image={optimizedImages.whoWeHelp} />
           <WhatDisruptDoesSection />
-          <ProofSection />
-          <WhyDifferentSection />
-          <FutureCapabilitiesSection />
+          <ProofSection image={optimizedImages.feature2} />
+          <WhyDifferentSection image={optimizedImages.feature4} />
+          <FutureCapabilitiesSection image={optimizedImages.feature5} />
           <ContactSection />
         </PageLayout>
 

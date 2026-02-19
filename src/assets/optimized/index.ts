@@ -44,27 +44,27 @@ import feature3DesktopAvif from './alternatives/feature-3-alt-image-desktop.avif
 import feature3DesktopPng from './alternatives/feature-3-alt-image-desktop.png'
 
 // Feature 4 - Why Different - ORIGINAL (why_different)
-// import feature4MobileWebp from './feature-4-image-mobile.webp'
-// import feature4MobileAvif from './feature-4-image-mobile.avif'
-// import feature4MobilePng from './feature-4-image-mobile.png'
-// import feature4TabletWebp from './feature-4-image-tablet.webp'
-// import feature4TabletAvif from './feature-4-image-tablet.avif'
-// import feature4TabletPng from './feature-4-image-tablet.png'
-// import feature4DesktopWebp from './feature-4-image-desktop.webp'
-// import feature4DesktopAvif from './feature-4-image-desktop.avif'
-// import feature4DesktopPng from './feature-4-image-desktop.png'
+import feature4MobileWebp from './feature-4-image-mobile.webp'
+import feature4MobileAvif from './feature-4-image-mobile.avif'
+import feature4MobilePng from './feature-4-image-mobile.png'
+import feature4TabletWebp from './feature-4-image-tablet.webp'
+import feature4TabletAvif from './feature-4-image-tablet.avif'
+import feature4TabletPng from './feature-4-image-tablet.png'
+import feature4DesktopWebp from './feature-4-image-desktop.webp'
+import feature4DesktopAvif from './feature-4-image-desktop.avif'
+import feature4DesktopPng from './feature-4-image-desktop.png'
 
 // Feature 4 - Why Different - ALTERNATIVE (office consultants)
-// To revert: uncomment ORIGINAL above, comment out ALTERNATIVE below
-import feature4MobileWebp from './alternatives/feature-4-alt-image-mobile.webp'
-import feature4MobileAvif from './alternatives/feature-4-alt-image-mobile.avif'
-import feature4MobilePng from './alternatives/feature-4-alt-image-mobile.png'
-import feature4TabletWebp from './alternatives/feature-4-alt-image-tablet.webp'
-import feature4TabletAvif from './alternatives/feature-4-alt-image-tablet.avif'
-import feature4TabletPng from './alternatives/feature-4-alt-image-tablet.png'
-import feature4DesktopWebp from './alternatives/feature-4-alt-image-desktop.webp'
-import feature4DesktopAvif from './alternatives/feature-4-alt-image-desktop.avif'
-import feature4DesktopPng from './alternatives/feature-4-alt-image-desktop.png'
+// To revert: uncomment ALTERNATIVE below, comment out ORIGINAL above
+// import feature4MobileWebp from './alternatives/feature-4-alt-image-mobile.webp'
+// import feature4MobileAvif from './alternatives/feature-4-alt-image-mobile.avif'
+// import feature4MobilePng from './alternatives/feature-4-alt-image-mobile.png'
+// import feature4TabletWebp from './alternatives/feature-4-alt-image-tablet.webp'
+// import feature4TabletAvif from './alternatives/feature-4-alt-image-tablet.avif'
+// import feature4TabletPng from './alternatives/feature-4-alt-image-tablet.png'
+// import feature4DesktopWebp from './alternatives/feature-4-alt-image-desktop.webp'
+// import feature4DesktopAvif from './alternatives/feature-4-alt-image-desktop.avif'
+// import feature4DesktopPng from './alternatives/feature-4-alt-image-desktop.png'
 
 // Feature 5 - EHS First. Enterprise Always. - ORIGINAL
 // import feature5MobileWebp from './feature-5-image-mobile.webp'
@@ -117,9 +117,9 @@ import feature2Placeholder from './placeholders/feature-2-image-desktop-placehol
 // Feature 3 Placeholder - ALTERNATIVE
 import feature3Placeholder from './placeholders/feature-3-alt-image-desktop-placeholder.webp'
 // Feature 4 Placeholder - ORIGINAL
-// import feature4Placeholder from './placeholders/feature-4-image-desktop-placeholder.webp'
+import feature4Placeholder from './placeholders/feature-4-image-desktop-placeholder.webp'
 // Feature 4 Placeholder - ALTERNATIVE
-import feature4Placeholder from './placeholders/feature-4-alt-image-desktop-placeholder.webp'
+// import feature4Placeholder from './placeholders/feature-4-alt-image-desktop-placeholder.webp'
 import whoWeHelpPlaceholder from './placeholders/who-we-help-image-desktop-placeholder.webp'
 
 export const optimizedImages = {

@@ -12,3 +12,9 @@ SSH_Public
 
 *storybook.log
 storybook-static
+
+# Playwright MCP logs
+.playwright-mcp/
+
+# Salvador vault docs
+docs/vault/

@@ -18,6 +18,7 @@ export default defineConfig({
   },
   optimizeDeps: {
     include: ['react', 'react-dom'],
+    exclude: ['@adrozdenko/design-system'],
   },
   build: {
     rollupOptions: {
