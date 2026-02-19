@@ -73,6 +73,9 @@ import feature4DesktopPng from './feature-4-image-desktop.png'
 // import feature5TabletWebp from './feature-5-image-tablet.webp'
 // import feature5TabletAvif from './feature-5-image-tablet.avif'
 // import feature5TabletPng from './feature-5-image-tablet.png'
+// import feature5DesktopWebp from './feature-5-image-desktop.webp'
+// import feature5DesktopAvif from './feature-5-image-desktop.avif'
+// import feature5DesktopPng from './feature-5-image-desktop.png'
 
 // Feature 5 - EHS First. Enterprise Always. - ALTERNATIVE (construction worker with tablet)
 // To revert: uncomment ORIGINAL above, comment out ALTERNATIVE below

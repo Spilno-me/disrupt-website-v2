@@ -96,17 +96,19 @@ function toLabel(kebab) {
   return kebab.split('-').map(capitalize).join(' ')
 }
 
+function die(msg) { console.error(`Error: ${msg}`); process.exit(1) }
+
 function parseArgs() {
   const args = process.argv.slice(2)
   const parsed = {}
 
   for (let i = 0; i < args.length; i++) {
     switch (args[i]) {
-      case '--source':  parsed.source = args[++i]; break
-      case '--name':    parsed.name = args[++i]; break
-      case '--section': parsed.section = args[++i]; break
-      case '--preset':  parsed.preset = args[++i]; break
-      case '--key':     parsed.key = args[++i]; break
+      case '--source':  parsed.source = args[++i] ?? die(`--source requires a value`); break
+      case '--name':    parsed.name = args[++i] ?? die(`--name requires a value`); break
+      case '--section': parsed.section = args[++i] ?? die(`--section requires a value`); break
+      case '--preset':  parsed.preset = args[++i] ?? die(`--preset requires a value`); break
+      case '--key':     parsed.key = args[++i] ?? die(`--key requires a value`); break
       case '--replace': parsed.replace = true; break
       case '--batch':   parsed.batch = true; break
       case '--dry-run': parsed.dryRun = true; break
@@ -328,8 +330,8 @@ async function updateBarrelFile(name, key, section, dryRun, replace) {
   const barrelPath = sectionConfig.barrelFile
 
   // Create barrel file if it doesn't exist
+  const initial = `export const ${sectionConfig.exportName} = {\n}\n`
   if (!existsSync(barrelPath)) {
-    const initial = `export const ${sectionConfig.exportName} = {\n}\n`
     if (dryRun) {
       console.log(`  [dry-run] Would create barrel file: ${barrelPath}`)
     } else {
@@ -338,7 +340,7 @@ async function updateBarrelFile(name, key, section, dryRun, replace) {
     }
   }
 
-  let content = await readFile(barrelPath, 'utf-8')
+  let content = existsSync(barrelPath) ? await readFile(barrelPath, 'utf-8') : initial
   let lines = content.split('\n')
 
   // Replace mode: remove existing entry first

@@ -1,6 +1,7 @@
 import { StrictMode, useEffect, lazy, Suspense } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { ErrorBoundary } from '@adrozdenko/design-system'
 import App from './App.tsx'
 import { useAnalytics } from './hooks/useAnalytics.ts'
 import './input.css'
@@ -31,15 +32,17 @@ createRoot(document.getElementById('root')!).render(
       <ScrollToTop />
       {/* <CursorPixels /> */}
       <AnalyticsWrapper>
-        <Suspense fallback={null}>
-          <Routes>
-            <Route path="/" element={<App />} />
-            <Route path="/product" element={<Product />} />
-            <Route path="/about" element={<About />} />
-            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-            <Route path="/terms-of-service" element={<TermsOfService />} />
-          </Routes>
-        </Suspense>
+        <ErrorBoundary>
+          <Suspense fallback={null}>
+            <Routes>
+              <Route path="/" element={<App />} />
+              <Route path="/product" element={<Product />} />
+              <Route path="/about" element={<About />} />
+              <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+              <Route path="/terms-of-service" element={<TermsOfService />} />
+            </Routes>
+          </Suspense>
+        </ErrorBoundary>
       </AnalyticsWrapper>
     </BrowserRouter>
   </StrictMode>,
