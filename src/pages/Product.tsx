@@ -15,6 +15,8 @@ import type { Industry } from '@adrozdenko/design-system'
 import { Building2, Factory, Zap, Pill, Truck } from 'lucide-react'
 import { productImages, industryImages } from '@/assets/optimized/product'
 import { useRouterNavigation } from '@/hooks/useRouterNavigation'
+import { SEOHead } from '@/components/SEOHead'
+import { WebPageSchema } from '@/components/StructuredData'
 
 const INDUSTRIES: Industry[] = [
   {
@@ -63,6 +65,16 @@ function Product() {
       renderContactLink={renderContactLink}
       onLogoClick={onLogoClick}
     >
+      <SEOHead
+        title="Product - AI Compliance & Safety Platform"
+        description="Streamline workplace safety compliance with AI-powered automation. Real-time incident tracking, predictive risk analysis, and automated reporting for construction, manufacturing, energy, pharma, and logistics."
+        canonical="/product"
+      />
+      <WebPageSchema
+        name="Product - AI Compliance & Safety Platform"
+        description="Streamline workplace safety compliance with AI-powered automation."
+        url="/product"
+      />
       <ProductHeroSection backgroundImage={productImages.productHero} />
       <IndustryCarouselSection industries={INDUSTRIES} />
       <FeaturesGridSection />

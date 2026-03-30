@@ -1,5 +1,7 @@
 import { PageLayout } from '@adrozdenko/design-system'
 import { useRouterNavigation } from '@/hooks/useRouterNavigation'
+import { SEOHead } from '@/components/SEOHead'
+import { WebPageSchema } from '@/components/StructuredData'
 
 function PrivacyPolicy() {
   const { renderNavLink, renderContactLink, onLogoClick } = useRouterNavigation()
@@ -11,6 +13,17 @@ function PrivacyPolicy() {
       renderContactLink={renderContactLink}
       onLogoClick={onLogoClick}
     >
+      <SEOHead
+        title="Privacy Policy"
+        description="Disrupt Inc. Privacy Information Statement. Learn how we collect, use, store, and safeguard your personal data in compliance with GDPR, NIS2, and other regulations."
+        canonical="/privacy-policy"
+        noindex={true}
+      />
+      <WebPageSchema
+        name="Privacy Policy"
+        description="Privacy Information Statement for Disrupt Inc."
+        url="/privacy-policy"
+      />
       <div className="flex-grow">
           <div className="container mx-auto px-6 py-24 max-w-4xl">
             <h1 className="text-4xl font-display font-bold text-center mb-8">Privacy Information Statement</h1>

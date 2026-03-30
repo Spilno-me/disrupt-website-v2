@@ -1,5 +1,7 @@
 import { PageLayout } from '@adrozdenko/design-system'
 import { useRouterNavigation } from '@/hooks/useRouterNavigation'
+import { SEOHead } from '@/components/SEOHead'
+import { WebPageSchema } from '@/components/StructuredData'
 
 function TermsOfService() {
   const { renderNavLink, renderContactLink, onLogoClick } = useRouterNavigation()
@@ -11,6 +13,17 @@ function TermsOfService() {
       renderContactLink={renderContactLink}
       onLogoClick={onLogoClick}
     >
+      <SEOHead
+        title="Terms of Service"
+        description="Terms of Service for Disrupt Inc. AI-powered automation solutions. Read about your rights, responsibilities, and our service commitments."
+        canonical="/terms-of-service"
+        noindex={true}
+      />
+      <WebPageSchema
+        name="Terms of Service"
+        description="Terms of Service for Disrupt Inc."
+        url="/terms-of-service"
+      />
       <div className="flex-grow">
           <div className="container mx-auto px-6 py-24 max-w-4xl">
             <h1 className="text-4xl font-display font-bold text-center mb-8">Terms of Service</h1>
