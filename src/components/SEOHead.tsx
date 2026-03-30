@@ -12,6 +12,9 @@ type SEOHeadProps = {
 const SITE_NAME = 'Disrupt Inc.'
 const BASE_URL = 'https://disrupt.inc'
 const DEFAULT_OG_IMAGE = `${BASE_URL}/assets/hero_bg_optimized.jpg`
+const DEFAULT_TITLE = `${SITE_NAME} - AI-Powered Automation Solutions`
+const DEFAULT_DESCRIPTION =
+  'AI-powered automation solutions that eliminate inefficiency and reduce costs.'
 
 export function SEOHead({
   title,
@@ -21,7 +24,7 @@ export function SEOHead({
   ogImage = DEFAULT_OG_IMAGE,
   noindex = false,
 }: SEOHeadProps) {
-  const fullTitle = title === SITE_NAME ? title : `${title} | ${SITE_NAME}`
+  const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`
   const canonicalUrl = `${BASE_URL}${canonical}`
 
   useEffect(() => {
@@ -46,7 +49,14 @@ export function SEOHead({
     setLink('canonical', canonicalUrl)
 
     return () => {
-      document.title = `${SITE_NAME} - AI-Powered Automation Solutions`
+      document.title = DEFAULT_TITLE
+      setMeta('description', DEFAULT_DESCRIPTION)
+      setMeta('robots', 'index, follow')
+      setMetaProperty('og:title', DEFAULT_TITLE)
+      setMetaProperty('og:description', DEFAULT_DESCRIPTION)
+      setMetaProperty('og:url', BASE_URL)
+      setMetaProperty('og:type', 'website')
+      setLink('canonical', `${BASE_URL}/`)
     }
   }, [fullTitle, description, canonicalUrl, ogType, ogImage, noindex])
 

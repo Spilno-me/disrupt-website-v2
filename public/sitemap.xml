@@ -18,16 +18,4 @@
         <changefreq>monthly</changefreq>
         <priority>0.8</priority>
     </url>
-    <url>
-        <loc>https://disrupt.inc/privacy-policy</loc>
-        <lastmod>2025-01-13</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.3</priority>
-    </url>
-    <url>
-        <loc>https://disrupt.inc/terms-of-service</loc>
-        <lastmod>2025-01-13</lastmod>
-        <changefreq>yearly</changefreq>
-        <priority>0.3</priority>
-    </url>
 </urlset>

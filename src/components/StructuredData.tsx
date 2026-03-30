@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useMemo } from 'react'
 
 const ORGANIZATION_SCHEMA = {
   '@context': 'https://schema.org',
@@ -13,7 +13,7 @@ const ORGANIZATION_SCHEMA = {
     email: 'contact@disruptinc.io',
     contactType: 'customer service',
   },
-  sameAs: [],
+  sameAs: ['https://linkedin.com/company/disrupt-software'],
 }
 
 const WEBSITE_SCHEMA = {
@@ -38,15 +38,18 @@ export function WebSiteSchema() {
 }
 
 export function WebPageSchema({ name, description, url }: WebPageSchemaProps) {
-  const data = {
-    '@context': 'https://schema.org',
-    '@type': 'WebPage',
-    name,
-    description,
-    url: `https://disrupt.inc${url}`,
-    isPartOf: { '@id': 'https://disrupt.inc/#website' },
-  }
-  return <JsonLd data={data} id="webpage-schema" />
+  const data = useMemo(
+    () => ({
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      name,
+      description,
+      url: `https://disrupt.inc${url}`,
+      isPartOf: { '@id': 'https://disrupt.inc/#website' },
+    }),
+    [name, description, url],
+  )
+  return <JsonLd data={data} id={`webpage-schema-${url}`} />
 }
 
 function JsonLd({ data, id }: { data: Record<string, unknown>; id: string }) {
