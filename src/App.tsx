@@ -13,6 +13,8 @@ import {
 } from '@adrozdenko/design-system'
 import { optimizedImages } from '@/assets/optimized'
 import { I18nLoader } from '@/components/I18nLoader'
+import { SEOHead } from '@/components/SEOHead'
+import { OrganizationSchema, WebSiteSchema, WebPageSchema } from '@/components/StructuredData'
 import { useRouterNavigation } from '@/hooks/useRouterNavigation'
 
 function App() {
@@ -21,6 +23,18 @@ function App() {
   return (
     <I18nLoader>
       <TooltipProvider>
+        <SEOHead
+          title="AI-Powered Automation Solutions"
+          description="AI-powered automation solutions that eliminate inefficiency and reduce costs. Free your teams from repetitive tasks to focus on meaningful impact."
+          canonical="/"
+        />
+        <OrganizationSchema />
+        <WebSiteSchema />
+        <WebPageSchema
+          name="Disrupt Inc. - AI-Powered Automation Solutions"
+          description="AI-powered automation solutions that eliminate inefficiency and reduce costs."
+          url="/"
+        />
         <PageLayout
           renderNavLink={renderNavLink}
           renderContactLink={renderContactLink}
